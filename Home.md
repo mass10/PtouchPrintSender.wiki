@@ -1,4 +1,4 @@
-# PtouchPrintSender 2021-10-23
+# PtouchPrintSender
 　ブラザー工業 ラベルプリンター向け b-PAC(Brother P-touch Applicable Component、COM コンポーネント)を用いて、プリンター出力を行うコマンドラインアプリケーションのサンプルです。
  
 # 補足
@@ -13,5 +13,6 @@
 
 # ADDRESS.tsv
 　アドレス帳です。
+
 # リンク
-* https://github.com/mass10/PtouchPrintSender
+* https://support.brother.co.jp/j/s/es/dev/ja/bpac/index.html
