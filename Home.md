@@ -15,4 +15,4 @@
 　アドレス帳です。
 
 # リンク
-* https://support.brother.co.jp/j/s/es/dev/ja/bpac/index.html
+* [b-PAC とは](https://support.brother.co.jp/j/s/es/dev/ja/bpac/index.html)
